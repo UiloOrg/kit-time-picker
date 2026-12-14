@@ -16,7 +16,7 @@
 - 分类：表单
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-time-picker](https://github.com/UiloOrg/kit-time-picker)
-- 文档：[uilo.dev/zh-CN/components/time-picker](https://uilo.dev/zh-CN/components/time-picker)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/time-picker](https://uiloorg.github.io/kit/zh-CN/components/time-picker)
 
 ## 安装
 
