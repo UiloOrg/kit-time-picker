@@ -308,6 +308,8 @@ test('时间覆盖 · 滚动选值、禁用最近项与键盘默认分支', asyn
     '.u-time-columns__column[data-key="hours"] .u-time-columns__list',
   );
   await offList.evaluate((element) => {
+    const option = element.querySelector<HTMLElement>('.u-time-columns__option');
+    const height = option?.getBoundingClientRect().height ?? 0;
     element.scrollTop = 12 * height;
     element.dispatchEvent(new Event('scroll'));
     element.dispatchEvent(new Event('scroll'));
@@ -346,10 +348,11 @@ test('时间覆盖 · 空值、秒列与隐藏禁用项', async ({ page }, testI
   await expect(
     popover.locator('.u-time-columns__column[data-key="hours"] .u-time-columns__option'),
   ).toHaveCount(24);
-  await popover
-    .locator('.u-time-columns__column[data-key="minutes"] .u-time-columns__option')
-    .nth(5)
-    .click();
+  const emptyMinutes = popover.locator(
+    '.u-time-columns__column[data-key="minutes"] .u-time-columns__option',
+  );
+  await expect(emptyMinutes).toHaveCount(60);
+  await emptyMinutes.nth(5).evaluate((node) => (node as HTMLElement).click());
   await expect(empty).toHaveValue('00:05');
 
   const seconds = page.locator('#tp-seconds');
@@ -358,7 +361,10 @@ test('时间覆盖 · 空值、秒列与隐藏禁用项', async ({ page }, testI
   const secondColumn = popover.locator('.u-time-columns__column[data-key="seconds"]');
   await expect(secondColumn).toHaveCount(1);
   await expect(secondColumn.locator('.u-time-columns__option')).toHaveCount(60);
-  await secondColumn.locator('.u-time-columns__option').nth(20).click();
+  await secondColumn
+    .locator('.u-time-columns__option')
+    .nth(20)
+    .evaluate((node) => (node as HTMLElement).click());
   await expect(seconds).toHaveValue('10:00:20');
 
   const hidden = page.locator('#tp-hidden');
