@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-time-picker/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 以时/分/秒列选择时间，支持步长、可选区间、范围选择、清空与触屏底部面板。
 
 - 分类：表单
