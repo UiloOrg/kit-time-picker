@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-time-picker/blob/main/RE
 Pick hours, minutes and seconds with step, limits, range selection, clearing and a touch bottom sheet.
 
 - Category: Form
-- Since: 0.1.0
 - Repository: [UiloOrg/kit-time-picker](https://github.com/UiloOrg/kit-time-picker)
 - Documentation: [uiloorg.github.io/kit/components/time-picker](https://uiloorg.github.io/kit/components/time-picker)
 

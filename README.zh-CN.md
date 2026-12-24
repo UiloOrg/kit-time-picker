@@ -12,7 +12,6 @@
 以时/分/秒列选择时间，支持步长、可选区间、范围选择、清空与触屏底部面板。
 
 - 分类：表单
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-time-picker](https://github.com/UiloOrg/kit-time-picker)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/time-picker](https://uiloorg.github.io/kit/zh-CN/components/time-picker)
 
