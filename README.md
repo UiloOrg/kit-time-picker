@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
-    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://uiloorg.github.io/kit/brand/uilo-kit-lockup-dark.svg" />
+    <img src="https://uiloorg.github.io/kit/brand/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
   </picture>
 </p>
 
@@ -833,7 +833,7 @@ Parse `HH:mm` or `HH:mm:ss`.
 | --------- | ----------------------------- | ------- | ----------- |
 | `value`   | `string \| null \| undefined` | —       | —           |
 
-**Returns**：`TimeParts | null`
+**Returns**: `TimeParts | null`
 
 #### `partsToSeconds`
 
@@ -847,7 +847,7 @@ Convert time parts to seconds within the day.
 | --------- | ----------- | ------- | ----------- |
 | `parts`   | `TimeParts` | —       | —           |
 
-**Returns**：`number`
+**Returns**: `number`
 
 #### `secondsToParts`
 
@@ -861,7 +861,7 @@ Convert seconds within the day to time parts, wrapping by day.
 | --------- | -------- | ------- | ----------- |
 | `seconds` | `number` | —       | —           |
 
-**Returns**：`TimeParts`
+**Returns**: `TimeParts`
 
 #### `formatTimeParts`
 
@@ -876,7 +876,7 @@ Format time parts; supports `HH`, `mm` and `ss`.
 | `parts`    | `TimeParts \| null` | —         | —           |
 | `pattern?` | `string`            | `'HH:mm'` | —           |
 
-**Returns**：`string`
+**Returns**: `string`
 
 #### `formatTime`
 
@@ -891,7 +891,7 @@ Format a time string.
 | `value`    | `string \| null \| undefined` | —         | —           |
 | `pattern?` | `string`                      | `'HH:mm'` | —           |
 
-**Returns**：`string`
+**Returns**: `string`
 
 #### `normalizeTime`
 
@@ -906,7 +906,7 @@ Normalize a time string to the given pattern.
 | `value`    | `string \| null \| undefined` | —         | —           |
 | `pattern?` | `string`                      | `'HH:mm'` | —           |
 
-**Returns**：`string | null`
+**Returns**: `string | null`
 
 #### `usesSeconds`
 
@@ -920,7 +920,7 @@ Whether the format includes a seconds column.
 | ---------- | -------- | --------- | ----------- |
 | `pattern?` | `string` | `'HH:mm'` | —           |
 
-**Returns**：`boolean`
+**Returns**: `boolean`
 
 #### `buildOptions`
 
@@ -935,7 +935,7 @@ Build column options; minutes are filtered by step.
 | `max`     | `number` | —       | —           |
 | `step?`   | `number` | `1`     | —           |
 
-**Returns**：`number[]`
+**Returns**: `number[]`
 
 #### `compareTime`
 
@@ -950,7 +950,7 @@ Compare two times; negative when left is earlier.
 | `left`    | `TimeParts` | —       | —           |
 | `right`   | `TimeParts` | —       | —           |
 
-**Returns**：`number`
+**Returns**: `number`
 
 #### `clampTime`
 
@@ -967,7 +967,7 @@ Clamp a time into the `[min, max]` range.
 | `max?`     | `string \| null`              | —         | —           |
 | `pattern?` | `string`                      | `'HH:mm'` | —           |
 
-**Returns**：`string | null`
+**Returns**: `string | null`
 
 #### `isTimeWithin`
 
@@ -983,4 +983,4 @@ Whether a candidate time falls within the allowed range.
 | `min?`      | `string \| null` | —       | —           |
 | `max?`      | `string \| null` | —       | —           |
 
-**Returns**：`boolean`
+**Returns**: `boolean`

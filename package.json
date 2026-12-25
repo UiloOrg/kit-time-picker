@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-time-picker",
   "version": "1.0.0",
-  "description": "Uilo base-vue UTimePicker 时间选择器组件",
+  "description": "UTimePicker time picker component for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
